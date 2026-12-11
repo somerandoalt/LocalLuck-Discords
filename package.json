@@ -1,0 +1,15 @@
+{
+  "name": "localluck-discord-bot",
+  "version": "0.1.0",
+  "description": "Discord bot for LocalLuck that shares player data with the Roblox script",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "discord.js": "^14.16.3"
+  }
+}

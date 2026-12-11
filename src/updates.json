@@ -1,0 +1,119 @@
+[
+  {
+    "Title": "Bigger multi spins",
+    "Notes": [
+      "!multispin and /spin count now go up to 50 spins, and every spin costs 1 coin"
+    ]
+  },
+  {
+    "Title": "How to play channel",
+    "Notes": [
+      "A simple tutorial for new players in Discord. Server managers can add it with /setup"
+    ]
+  },
+  {
+    "Title": "Staff are off the leaderboards",
+    "Notes": [
+      "Admins who can give, rig or spawn items no longer appear on leaderboards or win contests",
+      "They also pay no tax while they have those permissions"
+    ]
+  },
+  {
+    "Title": "Server events with a budget",
+    "Notes": [
+      "Server staff can run coin rains and server luck boosts for their own server with /serverevent",
+      "Each server has a daily budget that grows with its active players"
+    ]
+  },
+  {
+    "Title": "Server admins and server leaderboard",
+    "Notes": [
+      "Server staff (Manage Server) can block people from the bot in their server with /serveradmin",
+      "/top scope:this server ranks the players of one server"
+    ]
+  },
+  {
+    "Title": "Server log",
+    "Notes": [
+      "The bot owner can now see which servers use Local Luck, with basic server stats"
+    ]
+  },
+  {
+    "Title": "Real CS drop odds",
+    "Notes": [
+      "Cases and Souvenir packages now use CS2 odds: Covert 0.64%, Gold 0.26%",
+      "Rare drops are worth much more, so the average payback stays about the same"
+    ]
+  },
+  {
+    "Title": "Case Opener upgrade",
+    "Notes": [
+      "Multi and quick opens start at 25 cases. !upgrades buys +15 per rank, up to 100",
+      "Discord no longer shows the roll strip"
+    ]
+  },
+  {
+    "Title": "Add the bot to your server",
+    "Notes": [
+      "Server managers can use /setup to put the live boards in one channel, several, or new ones",
+      "Bot owners can add admins with /botadmin by ping or user ID"
+    ]
+  },
+  {
+    "Title": "No linking needed",
+    "Notes": [
+      "The Discord bot now works without linking a Roblox account",
+      "Linking is optional, for sharing coins and items with the in-game script"
+    ]
+  },
+  {
+    "Title": "Daily sticker sale",
+    "Notes": [
+      "!stickersale sells a few stickers that change every day, with limited stock",
+      "Rarer stickers show up less often and have less stock"
+    ]
+  },
+  {
+    "Title": "Fairer taxes and the public fund",
+    "Notes": [
+      "Tax is now progressive on your net worth, with a daily minimum wealth tax for millionaires",
+      "Only active players are billed. !tax pay can use savings, part payments or !tax pay stocks",
+      "!fund claim pays a daily dividend or relief from the vault, !fund luck buys a server luck boost"
+    ]
+  },
+  {
+    "Title": "Live Discord channels",
+    "Notes": [
+      "Events, seasons, mayor voting and update channels now keep themselves up to date",
+      "Mayor voting works by reaction, with the ups and downs of every mayor",
+      "Real weapon names with their numbers are shown in Discord"
+    ]
+  },
+  {
+    "Title": "Suggestion panel",
+    "Notes": [
+      "Send ideas and bug reports with buttons in Discord and see where each one stands",
+      "Repeats and spam are flagged or turned away"
+    ]
+  },
+  {
+    "Title": "Huntsman case and Contraband",
+    "Notes": [
+      "New limited Huntsman case with only 7,500 M4A4 | Howl to unbox",
+      "Once they are gone the Howl becomes Contraband"
+    ]
+  },
+  {
+    "Title": "Chase sticker",
+    "Notes": [
+      "Reason Gaming (Holo) | Katowice 2014 is a very rare chase sticker from holo capsules"
+    ]
+  },
+  {
+    "Title": "Upgrades and bigger multi opens",
+    "Notes": [
+      "!upgrades buys storage, crime, bounty hunting and protection upgrades",
+      "Open up to 100 cases or stickers at once. The multi case bonus was removed"
+    ]
+  }
+]
